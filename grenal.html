@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <!-- este é um comentário -->
+    <title>Comparativo GreNal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            width: 100%;
+        }
+        .coluna {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 300px;
+            border: 1px solid #ccc; /* A caixinha */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .logo {
+            width: 50%;
+            height: 100%;
+            margin-bottom: 20px;
+        }
+        .info {
+            width: 100%;
+            text-align: left;
+        }
+        .info p {
+            margin: 10px 0;
+            font-size: 14px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+        strong {
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Grêmio vs Internacional</h1>
+
+    <div class="container">
+        <div class="coluna">
+            <img src="gremio.png" alt="Logo Grêmio" class="logo">
+            <div class="info">
+                <p><strong>Nome do Clube:</strong> Grêmio FBPA</p>
+                <p><strong>Ano de Fundação:</strong> 1903</p>
+                <p><strong>Presidente:</strong> Alberto Guerra</p>
+                <p><strong>Técnico:</strong> Renato Portaluppi</p>
+                <p><strong>Cidade de Origem:</strong> Porto Alegre</p>
+            </div>
+        </div>
+
+        <div class="coluna">
+            <img src="inter.png" alt="Logo Internacional" class="logo">
+            <div class="info">
+                <p><strong>Nome do Clube:</strong> SC Internacional</p>
+                <p><strong>Ano de Fundação:</strong> 1909</p>
+                <p><strong>Presidente:</strong> Alessandro Barcellos</p>
+                <p><strong>Técnico:</strong> Roger Machado</p>
+                <p><strong>Cidade de Origem:</strong> Porto Alegre</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
